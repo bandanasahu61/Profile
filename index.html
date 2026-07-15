@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bandana Sahu — QA Engineer Portfolio</title>
+<meta name="description" content="Bandana Sahu — Aspiring Software Test Engineer. Manual & Automation Testing, Core Java, SQL, SAP ABAP." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#home">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="nav">
+    <a href="#home" class="nav__brand">Bandana Sahu</a>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="#home" data-nav>Home</a></li>
+      <li><a href="#about" data-nav>About</a></li>
+      <li><a href="#skills" data-nav>Skills</a></li>
+      <li><a href="#projects" data-nav>Projects</a></li>
+      <li><a href="#contact" data-nav class="nav__cta">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HOME / HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="section__inner hero__inner">
+
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Open to Opportunities</p>
+        <h1>Hi, I'm <span class="hero__highlight">Bandana Sahu</span></h1>
+        <p class="hero__role">Aspiring Software Test Engineer &amp; QA Enthusiast</p>
+        <p class="hero__desc">MCA graduate specializing in Manual &amp; Automation Testing, Core Java, SQL, and SAP ABAP. I find the bugs your users never should.</p>
+
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--outline">Get In Touch</a>
+        </div>
+
+        <div class="hero__socials" aria-label="Social links">
+          <a href="https://github.com/bandanasahu61" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56 0-.27-.01-1.17-.02-2.13-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.43-2.69 5.41-5.25 5.7.41.36.78 1.07.78 2.15 0 1.56-.01 2.81-.01 3.19 0 .31.21.67.8.56A10.51 10.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/bandanasahu61" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          </a>
+          <a href="https://instagram.com/bandanasahu61" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07c-1.28.06-2.15.26-2.91.56a5.87 5.87 0 0 0-2.13 1.38A5.87 5.87 0 0 0 .63 4.14c-.3.76-.5 1.63-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91.3.79.71 1.47 1.38 2.13.66.67 1.34 1.08 2.13 1.38.76.3 1.63.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a5.87 5.87 0 0 0 2.13-1.38 5.87 5.87 0 0 0 1.38-2.13c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.15-.56-2.91a5.87 5.87 0 0 0-1.38-2.13A5.87 5.87 0 0 0 19.86.63c-.76-.3-1.63-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4Zm6.41-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44Z"/></svg>
+          </a>
+          <a href="mailto:bandanasahupolasara@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm19 3.24-8.53 6.14a1 1 0 0 1-1.17 0L2.77 7.24A1 1 0 0 0 2 8.1v10.9c0 .28.22.5.5.5h19a.5.5 0 0 0 .5-.5V8.1a1 1 0 0 0-.79-.86ZM3.4 6l8.1 5.83a1 1 0 0 0 1 0L20.6 6H3.4Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="avatar-ring">
+          <img
+            id="profileImg"
+            class="avatar-photo"
+            src="profile.jpg"
+            alt="Bandana Sahu — Software Test Engineer"
+          />
+          <div class="avatar avatar--fallback" id="avatarFallback" hidden>BS</div>
+          <span class="orbit-badge orbit-badge--1">✓ Manual Testing</span>
+          <span class="orbit-badge orbit-badge--2">SQL</span>
+          <span class="orbit-badge orbit-badge--3">SAP ABAP</span>
+          <span class="orbit-badge orbit-badge--4">Core Java</span>
+        </div>
+      </div>
+
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="section__inner">
+      <p class="kicker">About Me</p>
+      <h2 class="section__title">Get to know my background &amp; approach to quality</h2>
+      <p class="section__lede">MCA graduate with a tester's eye for detail and a builder's curiosity for how software actually works.</p>
+
+      <div class="about-grid">
+
+        <div class="about-text">
+          <h3>Who I Am</h3>
+          <p>I'm a Fresher Software Test Engineer and MCA graduate <strong>(CGPA 8.1)</strong>, trained in Manual Testing, Core Java, SQL, and JIRA through QSpiders. I have a solid grasp of SDLC and STLC, and I care about finding the issue before the user does — not just checking a box.</p>
+          <p>As a SAP Certified Associate (ABAP Cloud), I bring both a developer's understanding of how systems are built and a tester's instinct for how they break. I recently designed and tested <strong>ShopZop</strong>, a B2B wholesale marketplace concept, end to end — from writing test cases to verifying defect fixes.</p>
+
+          <div class="about-facts">
+            <div><span class="about-facts__label">Education</span><span>MCA, NIST University</span></div>
+            <div><span class="about-facts__label">Location</span><span>Odisha, India</span></div>
+            <div><span class="about-facts__label">Focus</span><span>Software Testing &amp; QA</span></div>
+            <div><span class="about-facts__label">Availability</span><span>Open for Opportunities</span></div>
+          </div>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-card__num" data-count="8.1">0</span>
+            <span class="stat-card__label">CGPA (MCA)</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__num" data-count="3">0</span>
+            <span class="stat-card__label">Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__num" data-count="2" data-suffix="+">0</span>
+            <span class="stat-card__label">Certifications</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__num" data-count="100" data-suffix="%">0</span>
+            <span class="stat-card__label">Dedication</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="strengths">
+        <h3>Core Strengths</h3>
+        <div class="strength-list">
+          <div class="strength">
+            <div class="strength__top"><span>Attention to Detail</span><span class="strength__pct">95%</span></div>
+            <div class="strength__bar"><span style="--val:95%"></span></div>
+          </div>
+          <div class="strength">
+            <div class="strength__top"><span>Analytical Thinking</span><span class="strength__pct">92%</span></div>
+            <div class="strength__bar"><span style="--val:92%"></span></div>
+          </div>
+          <div class="strength">
+            <div class="strength__top"><span>Problem Solving</span><span class="strength__pct">90%</span></div>
+            <div class="strength__bar"><span style="--val:90%"></span></div>
+          </div>
+          <div class="strength">
+            <div class="strength__top"><span>Communication</span><span class="strength__pct">88%</span></div>
+            <div class="strength__bar"><span style="--val:88%"></span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section--alt" id="skills">
+    <div class="section__inner">
+      <p class="kicker">Technical Skills</p>
+      <h2 class="section__title">Tools &amp; expertise I bring to a QA team</h2>
+      <p class="section__lede">Spanning manual testing methodology, core programming, everyday QA tooling, and SAP.</p>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-card__icon">🧪</div>
+          <h3>Testing</h3>
+          <div class="skill-tags">
+            <span>Manual Testing</span><span>SDLC</span><span>STLC</span><span>Test Planning</span>
+            <span>Test Case Design</span><span>Defect Life Cycle</span><span>Regression Testing</span><span>Smoke &amp; Sanity</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon">💻</div>
+          <h3>Programming &amp; Query</h3>
+          <div class="skill-tags">
+            <span>Core Java</span><span>SQL</span><span>Python</span><span>C</span><span>C++</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon">🛠️</div>
+          <h3>Tools &amp; Technologies</h3>
+          <div class="skill-tags">
+            <span>JIRA</span><span>Git / GitHub</span><span>Postman</span><span>Linux</span><span>MS Excel</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card__icon">🧩</div>
+          <h3>SAP</h3>
+          <div class="skill-tags">
+            <span>SAP ABAP Cloud</span><span>SAP S/4HANA</span><span>SAP BTP</span><span>CDS Views</span><span>RAP Model</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="section__inner">
+      <p class="kicker">Featured Projects</p>
+      <h2 class="section__title">Recent work that shows how I think &amp; test</h2>
+      <p class="section__lede">A mix of testing-focused, SAP, and applied Python projects.</p>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-card__banner project-card__banner--1" aria-hidden="true">
+            <span class="banner-icon">🛒</span>
+          </div>
+          <div class="project-card__body">
+            <h3>ShopZop — B2B Wholesale Marketplace</h3>
+            <p>A B2B online marketplace concept enabling manufacturers, exporters, and suppliers to buy and sell goods in bulk at wholesale prices. Designed and tested end to end, from onboarding through checkout.</p>
+            <div class="project-card__tags">
+              <span>Manual Testing</span><span>Test Case Design</span><span>Defect Tracking</span><span>Regression</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/bandanasahu61" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__banner project-card__banner--2" aria-hidden="true">
+            <span class="banner-icon">🧑‍💼</span>
+          </div>
+          <div class="project-card__body">
+            <h3>Employee Management System</h3>
+            <p>An employee management application built on SAP ABAP with full CRUD operations and ALV reports, backed by Open SQL database operations.</p>
+            <div class="project-card__tags">
+              <span>SAP ABAP</span><span>Open SQL</span><span>ALV Reports</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/bandanasahu61" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__banner project-card__banner--3" aria-hidden="true">
+            <span class="banner-icon">📈</span>
+          </div>
+          <div class="project-card__body">
+            <h3>Stock Price Prediction System</h3>
+            <p>A Python-based time-series prediction project, built with documented test scenarios and expected-vs-actual validation notes.</p>
+            <div class="project-card__tags">
+              <span>Python</span><span>Time-Series</span><span>Validation</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/bandanasahu61" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--dark" id="contact">
+    <div class="section__inner">
+      <p class="kicker kicker--light">Get In Touch</p>
+      <h2 class="section__title section__title--light">I'm always open to new opportunities</h2>
+      <p class="section__lede section__lede--light">Have a QA role in mind, or just want to talk testing? Send me a message.</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <div class="contact-info__row">
+            <span class="contact-info__icon">👤</span>
+            <div><span class="contact-info__label">Full Name</span><span class="contact-info__value">Bandana Sahu</span></div>
+          </div>
+          <div class="contact-info__row">
+            <span class="contact-info__icon">✉️</span>
+            <div><span class="contact-info__label">Email</span><a class="contact-info__value" href="mailto:bandanasahupolasara@gmail.com">bandanasahupolasara@gmail.com</a></div>
+          </div>
+          <div class="contact-info__row">
+            <span class="contact-info__icon">📍</span>
+            <div><span class="contact-info__label">Location</span><span class="contact-info__value">Odisha, India</span></div>
+          </div>
+          <div class="contact-info__row">
+            <span class="contact-info__icon">🎓</span>
+            <div><span class="contact-info__label">Education</span><span class="contact-info__value">MCA Graduate — NIST University</span></div>
+          </div>
+          <div class="contact-info__row">
+            <span class="contact-info__icon">🟢</span>
+            <div><span class="contact-info__label">Availability</span><span class="contact-info__value">Open for Opportunities</span></div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com/bandanasahu61" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/bandanasahu61" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://instagram.com/bandanasahu61" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Send Me a Message</h3>
+          <div class="form-row">
+            <label for="fname">Your Name</label>
+            <input type="text" id="fname" name="name" placeholder="Full name" required />
+          </div>
+          <div class="form-row">
+            <label for="femail">Your Email</label>
+            <input type="email" id="femail" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" name="subject" placeholder="What's this about?" required />
+          </div>
+          <div class="form-row">
+            <label for="fmessage">Your Message</label>
+            <textarea id="fmessage" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Send Message</button>
+          <p class="form-note" id="formNote">This opens your email app with the message pre-filled — sent straight to bandanasahupolasara@gmail.com.</p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="section__inner footer__inner">
+    <p>© <span id="year"></span> Bandana Sahu. All rights reserved.</p>
+    <button class="to-top" id="toTop" aria-label="Back to top">Back to top ↑</button>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
